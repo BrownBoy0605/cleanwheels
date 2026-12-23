@@ -82,10 +82,10 @@ export default function PackagesSection({
   const router = useRouter();
   return (
     <section className="relative w-full min-h-screen">
-      {/* Red banner background with optional tire track image */}
-      <div className="relative z-0 overflow-hidden bg-[#E81E25] text-white w-full">
+      {/* Obsidian banner background with optional tire track image */}
+      <div className="relative z-0 overflow-hidden border-t border-gold/15 bg-card text-foreground w-full">
         {/* Gradient sheen */}
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_80%_at_90%_-10%,rgba(255,255,255,0.35),transparent_55%)]" />
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_80%_at_90%_-10%,rgba(205,174,114,0.22),transparent_60%)]" />
 
         {/* Optional decorative image (tire tracks) */}
         {backgroundImageUrl ? (
@@ -94,14 +94,14 @@ export default function PackagesSection({
             alt="Decorative tire track"
             fill
             priority
-            className="object-cover opacity-20 select-none"
+            className="object-cover opacity-10 select-none"
           />
         ) : null}
 
         <div className="container mx-auto px-4 py-12 md:py-16 relative z-10">
           <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6">
             <div>
-              <p className="text-xs font-semibold tracking-[0.25em] uppercase/5 opacity-90">
+              <p className="text-xs font-semibold tracking-[0.25em] uppercase/5 text-gold">
                 {sub}
               </p>
               <h2 className="mt-2 text-3xl md:text-5xl font-extrabold leading-[1.1]">
@@ -112,7 +112,7 @@ export default function PackagesSection({
             <Link href={ctaHref}>
               <Button
                 variant="secondary"
-                className="bg-white text-[#E81E25] hover:bg-white/90 hover:text-[#c4171d] font-semibold shadow-sm sm:translate-y-1"
+                className="bg-gold-gradient text-primary-foreground hover:brightness-110 font-semibold shadow-lg shadow-gold/20 sm:translate-y-1"
                 aria-label="Book now"
               >
                 BOOK NOW
@@ -127,7 +127,7 @@ export default function PackagesSection({
       {/* Cards wrapper that overlaps the red banner (white panel look) */}
       <div className="relative z-10 -mt-10 md:-mt-16">
         <div className="container mx-auto px-4">
-          <div className="rounded-2xl border border-black/5 bg-white shadow-xl dark:border-white/10 dark:bg-zinc-900 sm:mt-2 md:mt-7">
+          <div className="rounded-2xl border border-black/5 bg-white shadow-2xl shadow-black/50 dark:border-white/10 dark:bg-card sm:mt-2 md:mt-7">
             <motion.ul
               initial="hidden"
               whileInView="show"
@@ -147,16 +147,16 @@ export default function PackagesSection({
                   }}
                 >
                   <Link href={pkg.href ?? ctaHref} className="group block h-full w-full text-left">
-                    <Card className="h-full border-0 bg-white p-0 shadow-none dark:from-zinc-900 dark:to-zinc-900/60">
-                      <div className="rounded-xl h-full bg-white p-5 shadow-sm ring-1 ring-black/5 transition-all group-hover:-translate-y-0.5 group-hover:shadow md:group-hover:shadow-lg dark:bg-zinc-900 dark:ring-white/10">
+                    <Card className="h-full border-0 bg-transparent p-0 shadow-none">
+                      <div className="rounded-xl h-full bg-white p-5 shadow-sm ring-1 ring-black/5 transition-all group-hover:-translate-y-0.5 group-hover:shadow md:group-hover:shadow-lg dark:bg-secondary/40 dark:ring-white/10 dark:group-hover:ring-gold/40 dark:md:group-hover:shadow-gold/10">
                         <CardContent className="p-0">
                           {/* Icon + ribbon */}
                           <div className="mb-3 flex items-center gap-2">
-                            <span className="inline-flex h-10 w-10 items-center justify-center rounded-md bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300 shadow-sm">
+                            <span className="inline-flex h-10 w-10 items-center justify-center rounded-md bg-gold/10 text-gold ring-1 ring-gold/25 shadow-sm">
                               {pkg.icon}
                             </span>
                             {idx === 1 && (
-                              <Badge className="rounded-full" variant="secondary">
+                              <Badge className="rounded-full border-gold/30 bg-gold/10 text-gold" variant="secondary">
                                 Popular
                               </Badge>
                             )}
@@ -178,7 +178,7 @@ export default function PackagesSection({
                           </p>
 
                           {/* Price */}
-                          <div className="mt-3 inline-flex items-baseline gap-2 rounded-lg border border-emerald-200/60 bg-emerald-50 px-3 py-1.5 text-emerald-900 dark:border-emerald-800/50 dark:bg-emerald-900/30 dark:text-emerald-200">
+                          <div className="mt-3 inline-flex items-baseline gap-2 rounded-lg border border-gold/30 bg-gold/10 px-3 py-1.5 text-gold-light">
                             <span className="text-xl font-extrabold leading-none">{pkg.price}</span>
                             <span className="text-[10px] uppercase tracking-widest opacity-70">incl. taxes</span>
                           </div>
@@ -211,7 +211,7 @@ export default function PackagesSection({
                           </div>
 
                           {/* Decorative underline */}
-                          <div className="mt-3 h-1 w-12 rounded-full bg-emerald-500/80 group-hover:w-16 transition-[width]" />
+                          <div className="mt-3 h-1 w-12 rounded-full bg-gold-gradient group-hover:w-16 transition-[width]" />
                         </CardContent>
                       </div>
                     </Card>

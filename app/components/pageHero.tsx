@@ -59,7 +59,7 @@ export default function PageHero({
       />
 
       {/* Overlay (customizable) */}
-      <div />
+      <div className={cn("absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-background", overlayClassName)} />
 
       <div
         className={cn(
@@ -76,13 +76,13 @@ export default function PageHero({
                   const isLast = idx === breadcrumbs.length - 1;
                   return (
                     <li key={`${bc.label}-${idx}`} className="pt-15 flex items-center gap-2">
-                      {idx === 0 && <Home className="h-4 w-4" />}
+                      {idx === 0 && <Home className="h-4 w-4 text-gold" />}
                       {bc.href && !isLast ? (
-                        <Link href={bc.href} className="hover:text-white transition">
+                        <Link href={bc.href} className="hover:text-gold transition">
                           {bc.label}
                         </Link>
                       ) : (
-                        <span className={cn(isLast ? "text-white" : "")}>{bc.label}</span>
+                        <span className={cn(isLast ? "text-gold" : "")}>{bc.label}</span>
                       )}
                       {!isLast && <span>/</span>}
                     </li>
@@ -105,7 +105,8 @@ export default function PageHero({
                   asChild
                   variant={cta.variant ?? "default"}
                   className={cn(
-                    cta.variant === "default" ? "bg-[#8CE63A] text-black hover:bg-[#7bd72f]" : ""
+                    "shadow-lg shadow-gold/20",
+                    cta.variant === "default" ? "bg-gold-gradient text-primary-foreground hover:brightness-110" : ""
                   )}
                 >
                   <Link href={cta.href}>{cta.label}</Link>

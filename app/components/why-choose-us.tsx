@@ -36,7 +36,7 @@ export default function WhyChooseUs({
   return (
     <section className="container mx-auto grid grid-cols-1 items-center gap-8 px-4 py-12 md:grid-cols-2 md:gap-10 md:py-16">
       {/* Left image */}
-      <Card className="overflow-hidden border-0 bg-transparent shadow-none md:shadow">
+      <Card className="overflow-hidden border-0 bg-transparent shadow-none md:shadow-2xl md:shadow-black/50">
         <CardContent className="p-0">
           <div className="relative aspect-[16/11] w-full overflow-hidden rounded-xl">
             <Image
@@ -52,7 +52,7 @@ export default function WhyChooseUs({
 
       {/* Right content */}
       <div className="max-w-xl md:ml-auto">
-        <Badge variant="secondary" className="mb-2 bg-transparent px-0 text-xs tracking-[0.25em] text-[#E81E25]">
+        <Badge variant="secondary" className="mb-2 bg-transparent px-0 text-xs tracking-[0.25em] text-gold">
           {brand}
         </Badge>
 
@@ -72,10 +72,10 @@ export default function WhyChooseUs({
                 <span className="text-sm font-bold tabular-nums">{m.value}%</span>
               </div>
 
-              {/* Progress styled to match the red bar with pale track */}
+              {/* Progress styled as a champagne-gold bar on a subtle track */}
               <Progress
                 value={m.value}
-                className="h-2 rounded-full bg-rose-100 [&>div]:rounded-full [&>div]:bg-[#E81E25]"
+                className="h-2 rounded-full bg-white/10 [&>div]:rounded-full [&>div]:bg-gold-gradient"
               />
             </div>
           ))}

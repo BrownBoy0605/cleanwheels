@@ -23,10 +23,10 @@ import { Menu, MapPin } from "lucide-react";
 export default function Navbar() {
   const router = useRouter();
   return (
-    <header className="w-full border-b border-gray-700 bg-gray-900/80 text-white backdrop-blur supports-[backdrop-filter]:bg-gray-900/60 fixed top-0 z-50">
+    <header className="w-full border-b border-white/[0.07] bg-background/75 text-foreground backdrop-blur-xl supports-[backdrop-filter]:bg-background/60 fixed top-0 z-50">
       <div className="container mx-auto flex h-14 items-center justify-between px-4">
         {/* Logo */}
-        <button onClick={() => router.push("/")} className="font-bold text-xl text-white hover:opacity-80 transition">
+        <button onClick={() => router.push("/")} className="font-bold text-xl tracking-tight text-foreground hover:text-gold transition-colors">
           CleanWheels
         </button>
 
@@ -35,7 +35,7 @@ export default function Navbar() {
           <NavigationMenu>
             <NavigationMenuList className="flex gap-6">
               <NavigationMenuItem>
-                <button onClick={() => router.push("/")} className="hover:text-gray-300 text-sm font-medium">
+                <button onClick={() => router.push("/")} className="text-foreground/80 hover:text-gold transition-colors text-sm font-medium">
                   Home
                 </button>
               </NavigationMenuItem>
@@ -44,13 +44,13 @@ export default function Navbar() {
                 {/* Non-modal dropdown prevents scroll hijack */}
                 <DropdownMenu modal={false}>
                   <DropdownMenuTrigger asChild>
-                    <Button variant="ghost" className="text-sm font-medium">
+                    <Button variant="ghost" className="text-sm font-medium text-foreground/80 hover:text-gold">
                       Packages
                     </Button>
                   </DropdownMenuTrigger>
 
                   <DropdownMenuContent
-                    className="bg-gray-800 text-white border border-gray-700"
+                    className="bg-popover/95 text-foreground border border-white/10 backdrop-blur-xl"
                     align="start"
                   >
                     <DropdownMenuItem onClick={() => router.push("/quick-shine")}>
@@ -70,7 +70,7 @@ export default function Navbar() {
               </NavigationMenuItem>
 
               <NavigationMenuItem>
-                <button onClick={() => router.push("/booking")} className="hover:text-gray-300 text-sm font-medium">
+                <button onClick={() => router.push("/booking")} className="text-foreground/80 hover:text-gold transition-colors text-sm font-medium">
                   Contact Us
                 </button>
               </NavigationMenuItem>
@@ -78,7 +78,7 @@ export default function Navbar() {
           </NavigationMenu>
 
           {/* Location Badge */}
-          <Badge className="flex items-center gap-1 px-3 py-1 text-sm">
+          <Badge className="flex items-center gap-1 px-3 py-1 text-sm border-gold/30 bg-gold/10 text-gold">
             <MapPin size={14} /> Jaipur
           </Badge>
         </div>
@@ -93,21 +93,21 @@ export default function Navbar() {
               <SheetTitle>Navigation Menu</SheetTitle>
             </VisuallyHidden>
             <nav className="flex flex-col gap-4 text-lg font-medium">
-              <button onClick={() => router.push("/")} className="text-left hover:text-gray-300">Home</button>
+              <button onClick={() => router.push("/")} className="text-left hover:text-gold transition-colors">Home</button>
 
               {/* Simple list for mobile (keeps routing client-side, avoids nested dropdown in Sheet) */}
               <div className="flex flex-col gap-2">
-                <span className="text-sm uppercase text-gray-400">Packages</span>
-                <button onClick={() => router.push("/quick-shine")} className="text-left hover:text-gray-300">QUICK SHINE</button>
-                <button onClick={() => router.push("/deep-cleaning")} className="text-left hover:text-gray-300">DEEP CLEANING</button>
-                <button onClick={() => router.push("/rubbing-polishing")} className="text-left hover:text-gray-300">RUBBING &amp; POLISHING</button>
-                <button onClick={() => router.push("/ac-vent-foam-cleaning")} className="text-left hover:text-gray-300">AC VENT FOAM CLEANING</button>
+                <span className="text-sm uppercase tracking-[0.2em] text-gold/80">Packages</span>
+                <button onClick={() => router.push("/quick-shine")} className="text-left hover:text-gold transition-colors">QUICK SHINE</button>
+                <button onClick={() => router.push("/deep-cleaning")} className="text-left hover:text-gold transition-colors">DEEP CLEANING</button>
+                <button onClick={() => router.push("/rubbing-polishing")} className="text-left hover:text-gold transition-colors">RUBBING &amp; POLISHING</button>
+                <button onClick={() => router.push("/ac-vent-foam-cleaning")} className="text-left hover:text-gold transition-colors">AC VENT FOAM CLEANING</button>
               </div>
 
-              <button onClick={() => router.push("/booking")} className="text-left hover:text-gray-300">Contact Us</button>
+              <button onClick={() => router.push("/booking")} className="text-left hover:text-gold transition-colors">Contact Us</button>
 
          
-              <Badge className="w-fit flex items-center gap-1 px-3 py-1 text-sm">
+              <Badge className="w-fit flex items-center gap-1 px-3 py-1 text-sm border-gold/30 bg-gold/10 text-gold">
                 <MapPin size={14} /> Jaipur
               </Badge>
             </nav>

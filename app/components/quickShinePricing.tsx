@@ -52,23 +52,23 @@ export default function QuickShinePricing({
         </h2>
       </div>
 
-      <div className="w-full bg-[#8CE63A]/90 py-6">
+      <div className="w-full border-y border-gold/15 bg-card bg-[radial-gradient(70%_120%_at_50%_0%,rgba(205,174,114,0.14),transparent_70%)] py-8">
         <div className="mx-auto grid max-w-6xl grid-cols-1 gap-5 px-4 sm:grid-cols-2 lg:grid-cols-5">
           {tiersWithPrices.map((t) => (
             <a key={t.name} href={t.href ?? "#"} className="group">
               <Card className={cn(
-                "relative h-full overflow-hidden rounded-xl border border-white/40 bg-white/95 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl dark:border-white/10 dark:bg-zinc-900",
+                "relative h-full overflow-hidden rounded-xl border border-white/40 bg-white/95 dark:hover:border-gold/40 dark:hover:shadow-gold/10 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl dark:border-white/[0.08] dark:bg-background",
                 "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-black/40 dark:focus-visible:ring-white/50"
               )}>
-                <div className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100 bg-[radial-gradient(1200px_300px_at_10%_-20%,rgba(140,230,58,0.22),transparent)]" />
+                <div className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100 bg-[radial-gradient(1200px_300px_at_10%_-20%,rgba(205,174,114,0.16),transparent)]" />
 
                 <CardHeader className="items-center pb-0">
                   {t.popular && (
-                    <Badge className="absolute right-3 top-3 rounded-full px-2 text-xs">
+                    <Badge className="absolute right-3 top-3 z-10 rounded-full px-2 text-xs">
                       Popular
                     </Badge>
                   )}
-                  <div className="mt-4 rounded-2xl bg-zinc-50 p-4 ring-1 ring-black/5 dark:bg-zinc-900 dark:ring-white/10">
+                  <div className="mt-4 rounded-2xl bg-white p-4 ring-1 ring-gold/20">
                     <Image
                       src={t.img}
                       alt={t.name}
@@ -84,13 +84,13 @@ export default function QuickShinePricing({
                     {t.name.toUpperCase()}
                   </CardTitle>
 
-                  <p className="text-lg font-semibold text-zinc-900 dark:text-zinc-50">
+                  <p className="text-lg font-semibold text-zinc-900 dark:text-gold-light">
                     {formatINR(t.price)}
                   </p>
 
                   <Button
                     size="sm"
-                    className="mt-3 w-full rounded-md bg-[#8CE63A] text-black hover:bg-[#79d431]"
+                    className="mt-3 w-full rounded-md bg-gold-gradient text-primary-foreground hover:brightness-110"
                   >
                     Book Now
                   </Button>
