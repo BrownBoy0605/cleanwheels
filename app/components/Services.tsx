@@ -128,20 +128,20 @@ export default function ServicesGrid({
             <Card
               key={s.title}
               className="
-                group relative overflow-hidden border bg-card/60
+                group relative overflow-hidden border bg-card
                 transition-all duration-300
                 hover:-translate-y-1 hover:shadow-xl
-                dark:border-white/10
+                dark:border-white/[0.07] dark:hover:border-gold/40 dark:hover:shadow-gold/10
               "
             >
-              <div className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100 bg-[radial-gradient(1200px_300px_at_10%_-10%,rgba(140,230,58,0.18),transparent)]" />
+              <div className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100 bg-[radial-gradient(1200px_300px_at_10%_-10%,rgba(205,174,114,0.16),transparent)]" />
               <CardContent className="flex flex-col items-center justify-center gap-3 p-6">
                 <div
                   className="
                     rounded-2xl p-4 shadow-sm ring-1 ring-black/5
                     transition-transform duration-300 group-hover:scale-105
                     dark:ring-white/10
-                    bg-white/90 dark:bg-zinc-900/60
+                    bg-white/90 dark:bg-secondary/70
                   "
                 >
                   <Image
@@ -156,7 +156,7 @@ export default function ServicesGrid({
                 <h3 className="text-center text-base font-semibold tracking-tight md:text-lg">
                   {s.title}
                 </h3>
-                <span className="h-0.5 w-8 origin-center scale-x-0 bg-[#8CE63A] transition-transform duration-300 group-hover:scale-x-100" />
+                <span className="h-0.5 w-8 origin-center scale-x-0 bg-gold-gradient transition-transform duration-300 group-hover:scale-x-100" />
               </CardContent>
             </Card>
           );

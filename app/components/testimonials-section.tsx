@@ -56,7 +56,7 @@ function StarRating({ rating }: { rating: number }) {
         <Star
           key={star}
           className={`h-4 w-4 transition-colors ${
-            star <= rating ? "fill-yellow-400 text-yellow-400" : "text-gray-300 dark:text-gray-600"
+            star <= rating ? "fill-gold text-gold" : "text-gray-300 dark:text-gray-600"
           }`}
         />
       ))}
@@ -69,7 +69,7 @@ export default function TestimonialsCarousel({ items = DATA, className }: Props)
   return (
     <section className={"relative py-14 max-w-full " + (className ?? "")}>
       <div className="container mx-auto px-4">
-        <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-[#E81E25]">Reviews</p>
+        <p className="mb-2 text-xs font-semibold uppercase tracking-[0.25em] text-gold">Reviews</p>
         <h2 className="mb-8 text-3xl font-extrabold md:text-4xl">What our clients say</h2>
 
         <Carousel
@@ -82,10 +82,10 @@ export default function TestimonialsCarousel({ items = DATA, className }: Props)
           <CarouselContent className="-ml-4">
             {items.map((t, idx) => (
               <CarouselItem key={idx} className="pl-4 md:basis-1/2 lg:basis-1/3">
-                <Card className="relative overflow-visible border-0 bg-white/90 dark:bg-gray-900/80 p-6 shadow-lg rounded-xl md:p-8">
+                <Card className="relative overflow-visible border border-white/[0.07] bg-white/90 dark:bg-card p-6 shadow-xl shadow-black/40 rounded-xl md:p-8">
                   {/* subtle decorative quotes */}
-                  <Quote className="pointer-events-none absolute -top-3 -left-3 h-20 w-20 opacity-6 text-gray-400 dark:text-white/10" />
-                  <Quote className="pointer-events-none absolute -bottom-6 -right-4 h-20 w-20 rotate-180 opacity-6 text-gray-400 dark:text-white/10" />
+                  <Quote className="pointer-events-none absolute -top-3 -left-3 h-20 w-20 opacity-6 text-gray-400 dark:text-gold/15" />
+                  <Quote className="pointer-events-none absolute -bottom-6 -right-4 h-20 w-20 rotate-180 opacity-6 text-gray-400 dark:text-gold/15" />
 
                   <blockquote className="text-gray-800 dark:text-gray-100 text-sm leading-relaxed md:text-base mb-5">
                     {t.quote}
@@ -97,7 +97,7 @@ export default function TestimonialsCarousel({ items = DATA, className }: Props)
                     </div>
 
                     <div className="flex items-center gap-3">
-                      <Avatar className="h-12 w-12 ring-1 ring-gray-200 dark:ring-gray-700">
+                      <Avatar className="h-12 w-12 ring-1 ring-gray-200 dark:ring-gold/40">
                         <AvatarImage src={t.image} alt={t.name} />
                         <AvatarFallback>{initials(t.name)}</AvatarFallback>
                       </Avatar>

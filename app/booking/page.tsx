@@ -316,7 +316,7 @@ export default function BookingPage() {
                             whileTap={{ scale: 0.98 }}
                             className={`group relative overflow-hidden rounded-2xl border p-3 text-left transition-all hover:shadow-md ${selected ? "ring-2 ring-primary" : ""}`}
                           >
-                            <div className="relative aspect-[4/3] w-full">
+                            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl bg-white ring-1 ring-gold/15">
                               <Image src={p.img} alt={p.label} fill className="object-contain p-2" />
                             </div>
                             <div className="mt-2 flex items-start justify-between gap-2">
@@ -343,7 +343,7 @@ export default function BookingPage() {
                         const selected = car === c.key;
                         return (
                           <button key={c.key} type="button" onClick={() => setCar(c.key)} className={`group relative overflow-hidden rounded-2xl border p-3 text-left transition-all hover:shadow-md ${selected ? "ring-2 ring-primary" : ""}`}>
-                            <div className="relative aspect-[4/3] w-full">
+                            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl bg-white ring-1 ring-gold/15">
                               <Image src={c.img} alt={c.label} fill className="object-contain p-2" />
                             </div>
                             <div className="mt-2 flex items-center justify-between">
