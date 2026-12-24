@@ -128,7 +128,7 @@ export default function FooterSection() {
             </form>
 
             <div className="mt-6 flex items-center gap-3">
-              <Link aria-label="Instagram" href="#" className="grid h-10 w-10 place-items-center rounded-full bg-white/[0.06] ring-1 ring-white/10 transition-colors hover:bg-gold/15 hover:text-gold hover:ring-gold/40">
+              <Link aria-label="Instagram" href="https://www.instagram.com/cleanwheels_carcare/" target="_blank" rel="noopener noreferrer" className="grid h-10 w-10 place-items-center rounded-full bg-white/[0.06] ring-1 ring-white/10 transition-colors hover:bg-gold/15 hover:text-gold hover:ring-gold/40">
                 <Instagram className="h-5 w-5" />
               </Link>
               <Link aria-label="WhatsApp" href="#" className="grid h-10 w-10 place-items-center rounded-full bg-white/[0.06] ring-1 ring-white/10 transition-colors hover:bg-gold/15 hover:text-gold hover:ring-gold/40">
