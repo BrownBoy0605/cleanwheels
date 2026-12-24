@@ -2,6 +2,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useRouter } from "next/navigation";
 import {
   NavigationMenu,
@@ -26,7 +27,15 @@ export default function Navbar() {
     <header className="w-full border-b border-white/[0.07] bg-background/75 text-foreground backdrop-blur-xl supports-[backdrop-filter]:bg-background/60 fixed top-0 z-50">
       <div className="container mx-auto flex h-14 items-center justify-between px-4">
         {/* Logo */}
-        <button onClick={() => router.push("/")} className="font-bold text-xl tracking-tight text-foreground hover:text-gold transition-colors">
+        <button onClick={() => router.push("/")} className="group flex items-center gap-2.5 font-bold text-xl tracking-tight text-foreground hover:text-gold transition-colors">
+          <Image
+            src="/cleanwheels-logo.svg"
+            alt=""
+            width={34}
+            height={34}
+            priority
+            className="h-[34px] w-[34px] transition-transform duration-300 group-hover:rotate-[-8deg]"
+          />
           CleanWheels
         </button>
 
