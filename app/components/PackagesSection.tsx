@@ -57,7 +57,7 @@ const DEFAULT_PACKAGES: Package[] = [
     title: "AC VENT FOAM CLEANING",
     desc: "Breathe easy with our thorough AC vent foam cleaning service.",
     time: "Time · Around 1 hr",
-    price: "₹299/-",
+    price: "₹399/-",
     icon: <Wind className="h-6 w-6" aria-hidden />,
     href: "/booking",
     detailHref: "/ac-vent-foam-cleaning",

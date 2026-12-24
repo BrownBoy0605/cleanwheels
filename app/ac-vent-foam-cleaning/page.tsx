@@ -32,7 +32,7 @@ export default function ACVentFoamCleaning() {
                     ]}
                 />
 
-                <QuickShinePricing prices={[299, 299, 299, 299, 299]} />
+                <QuickShinePricing prices={[399, 399, 399, 399, 399]} />
 
                 <FooterSection />
                 </div>
