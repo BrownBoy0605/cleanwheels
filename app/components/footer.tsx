@@ -84,19 +84,21 @@ export default function FooterSection() {
           {/* Solutions Column */}
           <div>
             <h3 className="text-lg font-extrabold tracking-tight">OUR SOLUTIONS <span className="text-gold">//</span></h3>
-            <ul className="mt-4 grid grid-cols-2 gap-y-2 text-white/90">
-              <li>
-                <button onClick={() => router.push("/deep-cleaning")} className="hover:text-gold transition-colors">Deep Cleaning</button>
-              </li>
-              <li className="text-white/70">BOOKING</li>
-              <li>
-                <button onClick={() => router.push("/rubbing-polishing")} className="hover:text-gold transition-colors">Rubbing &amp; Polishing</button>
-              </li>
+            <ul className="mt-4 flex flex-col items-start gap-2 text-white/90">
               <li>
                 <button onClick={() => router.push("/quick-shine")} className="hover:text-gold transition-colors">Quick Shine</button>
               </li>
               <li>
+                <button onClick={() => router.push("/deep-cleaning")} className="hover:text-gold transition-colors">Deep Cleaning</button>
+              </li>
+              <li>
+                <button onClick={() => router.push("/rubbing-polishing")} className="hover:text-gold transition-colors">Rubbing &amp; Polishing</button>
+              </li>
+              <li>
                 <button onClick={() => router.push("/ac-vent-foam-cleaning")} className="hover:text-gold transition-colors">AC Vent Foam Cleaning</button>
+              </li>
+              <li>
+                <button onClick={() => router.push("/booking")} className="hover:text-gold transition-colors">Booking</button>
               </li>
             </ul>
           </div>
