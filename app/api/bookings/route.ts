@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { sendBookingNotification, sendCustomerConfirmation } from "@/lib/email";
+import { isAdminRequest } from "@/lib/admin-auth";
 
 export async function POST(request: NextRequest) {
   try {
@@ -74,8 +75,11 @@ export async function POST(request: NextRequest) {
   }
 }
 
-export async function GET() {
+export async function GET(request: NextRequest) {
   try {
+    if (!isAdminRequest(request)) {
+      return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+    }
     const bookings = await prisma.booking.findMany({
       orderBy: { createdAt: "desc" },
     });
