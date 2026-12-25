@@ -71,9 +71,9 @@ export default function Navbar() {
                     <DropdownMenuItem onClick={() => router.push("/rubbing-polishing")}>
                       RUBBING &amp; POLISHING
                     </DropdownMenuItem>
-                    {/* <DropdownMenuItem onClick={() => router.push("/ac-vent-foam-cleaning")}>
+                    <DropdownMenuItem onClick={() => router.push("/ac-vent-foam-cleaning")}>
                       AC VENT FOAM CLEANING
-                    </DropdownMenuItem> */}
+                    </DropdownMenuItem>
                   </DropdownMenuContent>
                 </DropdownMenu>
               </NavigationMenuItem>

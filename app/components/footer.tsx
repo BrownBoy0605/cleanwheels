@@ -95,9 +95,9 @@ export default function FooterSection() {
               <li>
                 <button onClick={() => router.push("/quick-shine")} className="hover:text-gold transition-colors">Quick Shine</button>
               </li>
-              {/* <li>
-                <button onClick={() => router.push("/ac-vent-foam-cleaning")} className="hover:underline">AC Vent Foam Cleaning</button>
-              </li> */}
+              <li>
+                <button onClick={() => router.push("/ac-vent-foam-cleaning")} className="hover:text-gold transition-colors">AC Vent Foam Cleaning</button>
+              </li>
             </ul>
           </div>
 
