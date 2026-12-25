@@ -21,7 +21,8 @@ import {
   Search,
   ArrowUpDown,
   CheckCircle2,
-  Circle
+  Circle,
+  LogOut
 } from "lucide-react";
 
 interface Booking {
@@ -92,13 +93,23 @@ export default function AllBookingsPage() {
     try {
       setLoading(true);
       const response = await fetch("/api/bookings");
+      if (response.status === 401) {
+        // Session expired or missing: back to the admin login.
+        window.location.href = "/admin/login?next=/allBookings";
+        return;
+      }
       const data = await response.json();
-      setAllBookings(data);
+      setAllBookings(Array.isArray(data) ? data : []);
     } catch (error) {
       console.error("Failed to fetch bookings:", error);
     } finally {
       setLoading(false);
     }
+  }
+
+  async function logout() {
+    await fetch("/api/admin/logout", { method: "POST" }).catch(() => {});
+    window.location.href = "/admin/login";
   }
 
   function applyFiltersAndSort() {
@@ -278,7 +289,13 @@ export default function AllBookingsPage() {
       <div className="mx-auto max-w-4xl px-4 md:px-8 pt-20 pb-16">
         {/* Header */}
         <div className="mb-8">
-          <h1 className="text-4xl font-bold tracking-tight mb-2">All Bookings</h1>
+          <div className="mb-2 flex items-center justify-between gap-4">
+            <h1 className="text-4xl font-bold tracking-tight">All Bookings</h1>
+            <Button variant="outline" size="sm" onClick={logout} className="gap-2 hover:text-gold">
+              <LogOut className="h-4 w-4" />
+              Logout
+            </Button>
+          </div>
           <p className="text-muted-foreground">
             Total: <span className="font-semibold text-foreground">{allBookings.length}</span> • 
             <span className="ml-2">Upcoming: <span className="font-semibold text-foreground">{upcomingCount}</span></span> •
