@@ -93,7 +93,7 @@ export default function Hero({
               <Button size="lg" className="gap-2 shadow-lg shadow-gold/20" onClick={() => router.push("/booking")}>
                 Book Now <ChevronRight className="h-4 w-4" />
               </Button>
-              <a href="https://wa.me/919251224199" target="_blank" rel="noreferrer">
+              <a href="https://wa.me/919257801424" target="_blank" rel="noreferrer">
                 <Button size="lg" variant="secondary" className="gap-2 border border-white/15 bg-white/10 backdrop-blur-md hover:bg-white/15">
                   <Phone className="h-4 w-4" />
                   Contact Us
@@ -121,7 +121,7 @@ export default function Hero({
 
       {/* Floating WhatsApp button (bottom-left) */}
       <a
-        href="https://wa.me/919251224199"
+        href="https://wa.me/918000778398"
         target="_blank"
         rel="noreferrer"
         className="fixed left-4 bottom-4 z-20"

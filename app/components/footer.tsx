@@ -26,21 +26,29 @@ export default function FooterSection() {
             </div>
           </div>
 
-          <div className="flex flex-col md:items-center md:justify-center">
-            <div className="flex items-center gap-6">
-              <a href="tel:9257801424" className="font-semibold hover:text-gold transition-colors">
-                9257801424
-              </a>
-              <a href="tel:8000778398" className="font-semibold hover:text-gold transition-colors">
-                8000778398
-              </a>
+          <div className="flex md:justify-center">
+            <div className="flex items-start gap-3">
+              <Phone className="mt-0.5 h-4 w-4 text-gold" />
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold/80">Call or WhatsApp</p>
+                <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1">
+                  <a href="tel:9257801424" className="font-semibold hover:text-gold transition-colors">
+                    9257801424
+                  </a>
+                  <span className="text-gold/40" aria-hidden>·</span>
+                  <a href="tel:8000778398" className="font-semibold hover:text-gold transition-colors">
+                    8000778398
+                  </a>
+                </div>
+                <p className="mt-1 text-muted-foreground">Service hours: 9 AM – 5 PM</p>
+              </div>
             </div>
           </div>
 
           <div className="flex items-center justify-start gap-2 md:justify-end">
             <Mail className="h-4 w-4 text-gold" />
-            <a href="mailto:info@cleanwheels.com" className="font-semibold hover:text-gold transition-colors">
-              info@cleanwheels.com
+            <a href="mailto:cleanwheels.in@gmail.com" className="font-semibold hover:text-gold transition-colors">
+              cleanwheels.in@gmail.com
             </a>
           </div>
         </div>
@@ -62,8 +70,8 @@ export default function FooterSection() {
               </div>
               <div>
                 <p className="text-xs uppercase tracking-wider text-white/70">Talk To Our Support</p>
-                <a href="tel:9251224199" className="text-xl font-bold text-foreground hover:text-gold transition-colors">
-                  9251224199
+                <a href="tel:9257801424" className="text-xl font-bold text-foreground hover:text-gold transition-colors">
+                  9257801424
                 </a>
               </div>
             </Card>

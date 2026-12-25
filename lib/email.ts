@@ -1,10 +1,16 @@
 import nodemailer, { Transporter } from "nodemailer";
 
+// Booking emails are sent from and delivered to this Gmail account by default.
+// GMAIL_USER / OWNER_EMAIL env vars override it if set.
+const BOOKING_EMAIL = "cleanwheels.in@gmail.com";
+const SENDER_EMAIL = process.env.GMAIL_USER || BOOKING_EMAIL;
+const OWNER_EMAIL = process.env.OWNER_EMAIL || BOOKING_EMAIL;
+
 // Configure your Gmail credentials
 const transporter: Transporter = nodemailer.createTransport({
   service: "gmail",
   auth: {
-    user: process.env.GMAIL_USER,
+    user: SENDER_EMAIL,
     pass: process.env.GMAIL_APP_PASSWORD, // Use Gmail App Password, not regular password
   },
 });
@@ -30,8 +36,8 @@ export async function sendBookingNotification(
     const packagesList = booking.packages.join(", ");
     
     const mailOptions = {
-      from: process.env.GMAIL_USER,
-      to: process.env.OWNER_EMAIL, // Set this to owner's email
+      from: SENDER_EMAIL,
+      to: OWNER_EMAIL, // Owner inbox that receives new-booking notifications
       subject: `🚗 New Booking Received - ID: ${booking.bookingId}`,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
@@ -115,7 +121,7 @@ export async function sendCustomerConfirmation(
     const packagesList = booking.packages.join(", ");
     
     const mailOptions = {
-      from: process.env.GMAIL_USER,
+      from: SENDER_EMAIL,
       to: email,
       subject: `✅ Booking Confirmed - Your Service ID: ${booking.bookingId}`,
       html: `

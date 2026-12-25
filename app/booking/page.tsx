@@ -487,7 +487,7 @@ export default function BookingPage() {
                 </CardContent>
               </Card>
 
-              <div className="mt-4 text-center text-xs text-muted-foreground">Need help? Contact our support at <a className="underline">support@cleanwheels.example</a></div>
+              <div className="mt-4 text-center text-xs text-muted-foreground">Need help? Contact our support at <a href="mailto:cleanwheels.in@gmail.com" className="underline hover:text-gold">cleanwheels.in@gmail.com</a></div>
             </div>
           </div>
         </div>
