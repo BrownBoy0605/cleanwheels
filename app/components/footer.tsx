@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Card } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
-import { Phone, Mail, MapPin, Instagram, BadgeCheck } from "lucide-react";
+import { Phone, Mail, MapPin, Instagram, Facebook } from "lucide-react";
 
 
 export default function FooterSection() {
@@ -138,8 +138,8 @@ export default function FooterSection() {
               <Link aria-label="Instagram" href="https://www.instagram.com/cleanwheels_carcare/" target="_blank" rel="noopener noreferrer" className="grid h-10 w-10 place-items-center rounded-full bg-white/[0.06] ring-1 ring-white/10 transition-colors hover:bg-gold/15 hover:text-gold hover:ring-gold/40">
                 <Instagram className="h-5 w-5" />
               </Link>
-              <Link aria-label="WhatsApp" href="#" className="grid h-10 w-10 place-items-center rounded-full bg-white/[0.06] ring-1 ring-white/10 transition-colors hover:bg-gold/15 hover:text-gold hover:ring-gold/40">
-                <BadgeCheck className="h-5 w-5" />
+              <Link aria-label="Facebook" href="https://www.facebook.com/share/1A56uQKd3w/" target="_blank" rel="noopener noreferrer" className="grid h-10 w-10 place-items-center rounded-full bg-white/[0.06] ring-1 ring-white/10 transition-colors hover:bg-gold/15 hover:text-gold hover:ring-gold/40">
+                <Facebook className="h-5 w-5" />
               </Link>
             </div>
           </div>
